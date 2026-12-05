@@ -256,6 +256,3 @@ fourth Windows 64-bit entry containing MinGW.
 **Naeem Hasan Md Mehedi**  
 Department of Computer Science and Engineering  
 Jatiya Kabi Kazi Nazrul Islam University, Bangladesh  
-[Portfolio](https://mehedinaeem.dev) · [GitHub](https://github.com/mehedinaeem)
-# Computer-Graphics-Setup
-# Computer-Graphics-Setup

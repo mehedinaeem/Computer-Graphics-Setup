@@ -20,7 +20,4 @@ Release/
 # Local installer
 codeblocks-*-setup.exe
 
-# Keep the screenshots directory available without committing placeholders.
-screenshots/*
-!screenshots/.gitkeep
 downloads/codeblocks-25.03mingw-setup.zip
