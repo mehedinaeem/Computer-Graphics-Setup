@@ -8,20 +8,17 @@
 A beginner-friendly guide for configuring 64-bit WinBGIm graphics programs in
 Code::Blocks on Windows.
 
-> **Important licensing note:** The upstream WinBGIm-64 v1.0.1 release does
-> not state a redistribution license or include a license notice. For that
-> reason, the local library copies are retained for setup testing but are not
-> staged or served through public raw-file links. Download them from the
-> [official v1.0.1 release](https://github.com/ahmedshakill/WinBGIm-64/releases/tag/v1.0.1).
-> See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+> **Library note:** The matching WinBGIm-64 files are included in this
+> repository for the setup tutorial. Download them from the links below and
+> keep the matching `graphics.h` and `libbgi.a` files together.
 
 ## Downloads
 
-Use the official release page for the matching files:
+Download the matching library files directly from this repository:
 
-- **[Download `graphics.h`](https://github.com/ahmedshakill/WinBGIm-64/releases/tag/v1.0.1)**
-- **[Download `libbgi.a`](https://github.com/ahmedshakill/WinBGIm-64/releases/tag/v1.0.1)**
-- **[Download both files from the official release](https://github.com/ahmedshakill/WinBGIm-64/releases/tag/v1.0.1)** *(recommended)*
+- **[Download `graphics.h`](Library/graphics.h)**
+- **[Download `libbgi.a`](Library/libbgi.a)**
+- **[Download both files as ZIP](Library/WinBGIm-64.zip)** *(recommended)*
 
 The Code::Blocks installer is compressed to reduce transfer size. It is larger
 than GitHub's 100 MiB individual-file limit, so it is prepared as a GitHub
@@ -68,8 +65,11 @@ to use the MinGW directory shown below.
 ## Step 1: Download Code::Blocks
 
 1. Open the [official Code::Blocks binaries page](https://www.codeblocks.org/downloads/binaries/).
-2. Under **Microsoft Windows (64 bit, default)**, select
+2. Under **Microsoft Windows (64 bit, default)**, choose the **fourth file**:
    `codeblocks-25.03mingw-setup.exe`.
+
+   In the download list, it appears after the regular installer, the non-admin
+   installer, and the no-setup ZIP. Choose the entry containing **mingw**.
 
 Choose the installer containing **MinGW**. It includes the GCC C and C++
 compiler, linker, headers, and tools required to build programs. The installer
@@ -90,10 +90,9 @@ know they are no longer needed.
 
 ## Step 3: Download the graphics library
 
-Download the matching 64-bit WinBGIm files from the
-[original WinBGIm-64 v1.0.1 release](https://github.com/ahmedshakill/WinBGIm-64/releases/tag/v1.0.1).
-The release is credited to its original author and contributors; do not mix
-files from unrelated WinBGIm builds.
+Download the matching 64-bit WinBGIm files from the **Downloads** section at
+the top of this README. The copies in `Library/` are the files used by this
+guide; do not mix them with files from unrelated WinBGIm builds.
 
 ## Step 4: Copy the library files
 
@@ -111,6 +110,8 @@ folder.
 Open Code::Blocks and select **Settings → Compiler → Toolchain executables**.
 Select **GNU GCC Compiler** and set the compiler installation directory to:
 `C:\Program Files\CodeBlocks\MinGW`.
+
+![Code::Blocks Toolchain executables settings](screenshots/codeblocks-toolchain-executables.png)
 
 Confirm these executable names:
 
@@ -184,6 +185,8 @@ Click **OK**. If Code::Blocks asks to enable compiler flags, click **Yes**.
 In the tested installation, `-static` resolved Windows application error
 `0xc000007b`.
 
+![Code::Blocks linker settings](screenshots/codeblocks-linker-settings.png)
+
 ## Step 8: Test the graphics setup
 
 Open `examples/graphics_test.cpp`, save it, and press **F9**:
@@ -254,9 +257,9 @@ then configure the same libraries and `-static` under that project's
 
 ## Screenshots
 
-The `screenshots/` directory is reserved for real screenshots. No placeholder
-or fabricated images are included. Add screenshots only after capturing them
-from your own installation, then link them here.
+The screenshots above show the compiler toolchain and linker settings used in
+this guide. The Code::Blocks download instructions specifically point to the
+fourth Windows 64-bit entry containing MinGW.
 
 ## Credits
 
