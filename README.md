@@ -20,22 +20,6 @@ Download the matching library files directly from this repository:
 - **[Download `libbgi.a`](Library/libbgi.a)**
 - **[Download both files as ZIP](Library/WinBGIm-64.zip)** *(recommended)*
 
-The Code::Blocks installer is compressed to reduce transfer size. It is larger
-than GitHub's 100 MiB individual-file limit, so it is prepared as a GitHub
-Release asset rather than a normal repository file:
-
-- **[Download the compressed Code::Blocks installer](https://github.com/mehedinaeem/Computer-Graphics-Setup/releases/latest/download/codeblocks-25.03mingw-setup.zip)**
-
-After downloading the ZIP, right-click it in File Explorer and choose
-**Extract All**, or open PowerShell in its folder and run:
-
-```powershell
-Expand-Archive .\codeblocks-25.03mingw-setup.zip .\codeblocks-installer
-```
-
-Open the extracted folder and run `codeblocks-25.03mingw-setup.exe` to begin
-installation. Do not run the installer directly from inside the ZIP.
-
 To download this entire repository, open the GitHub page, select **Code**,
 then select **Download ZIP**.
 
