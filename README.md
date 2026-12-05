@@ -253,6 +253,6 @@ fourth Windows 64-bit entry containing MinGW.
 
 ## Author
 
-**Naeem Hasan Md Mehedi**  
+**Md Mehedi Hasan Naeem**  
 Department of Computer Science and Engineering  
 Jatiya Kabi Kazi Nazrul Islam University, Bangladesh  
