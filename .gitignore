@@ -1,0 +1,26 @@
+# Code::Blocks and compiler output
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.out
+bin/
+obj/
+Debug/
+Release/
+
+# IDE and generated project files
+*.depend
+*.layout
+*.cbp
+.idea/
+.vscode/
+
+# Local installer
+codeblocks-*-setup.exe
+
+# Keep the screenshots directory available without committing placeholders.
+screenshots/*
+!screenshots/.gitkeep
+downloads/codeblocks-25.03mingw-setup.zip
